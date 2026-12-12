@@ -1,0 +1,160 @@
+{
+ "title": "Bảng lịch đăng chi tiết trong tuần (4 Video dài + 12 Shorts)",
+ "note": "dow: 1 = Thứ 2 … 6 = Thứ 7, 0 = Chủ nhật. Sửa file này rồi tải lại trang là bảng đổi theo.",
+ "days": [
+  {
+   "dow": 1,
+   "name": "Thứ 2",
+   "posts": [
+    {
+     "time": "11:30",
+     "format": "Short #11",
+     "cluster": "Cụm CN",
+     "role": "Mẹo nhanh / Góc phụ của Video dài CN (gắn link Video liên quan về bài CN)",
+     "goal": "Đón lượt lướt giờ nghỉ trưa đầu tuần, kéo thêm view đợt 2 cho video CN."
+    },
+    {
+     "time": "16:30",
+     "format": "Short #12",
+     "cluster": "Cụm CN",
+     "role": "Phản biện / Sai lầm phổ biến của chủ đề CN (gắn link Video liên quan về bài CN)",
+     "goal": "Kích thích bình luận cuối ngày trước khi khép lại chu kỳ của video CN."
+    },
+    {
+     "time": "20:30",
+     "format": "VIDEO DÀI #1",
+     "cluster": "",
+     "role": "Chủ đề chính đầu tuần (Cách nhau 26,5 tiếng so với Video dài CN)",
+     "goal": "Đón lưu lượng người xem rảnh rỗi buổi tối, tối ưu CTR & thời lượng xem."
+    }
+   ]
+  },
+  {
+   "dow": 2,
+   "name": "Thứ 3",
+   "posts": [
+    {
+     "time": "11:30",
+     "format": "Short #1",
+     "cluster": "Cụm T2",
+     "role": "Mồi nhử (Hook/Teaser) đặt vấn đề từ Video dài T2 (gắn link về bài T2)",
+     "goal": "Tạo phễu kéo khán giả mới từ luồng Shorts sang xem bản đầy đủ."
+    },
+    {
+     "time": "17:30",
+     "format": "Short #2",
+     "cluster": "Cụm T2",
+     "role": "Mẹo nhanh / Giải quyết 1 ngách nhỏ của bài T2 (gắn link về bài T2)",
+     "goal": "Giữ nhịp tương tác buổi chiều tan tầm, tăng tín hiệu liên quan cho chủ đề T2."
+    },
+    {
+     "time": "20:30",
+     "format": "Short #3",
+     "cluster": "Cụm T2",
+     "role": "Phản biện / Góc nhìn gây tranh luận từ bài T2 (gắn link về bài T2)",
+     "goal": "Đẩy cao tỷ lệ bình luận và xem lại (Loop) vào khung giờ vàng buổi tối."
+    }
+   ]
+  },
+  {
+   "dow": 3,
+   "name": "Thứ 4",
+   "posts": [
+    {
+     "time": "12:00",
+     "format": "Short #4",
+     "cluster": "Cụm T4",
+     "role": "Teaser mở đường hé lộ kết quả bất ngờ sắp có trong Video dài tối nay",
+     "goal": "Làm nóng tệp khán giả quan tâm đến chủ đề mới trước giờ công chiếu."
+    },
+    {
+     "time": "20:00",
+     "format": "VIDEO DÀI #2",
+     "cluster": "",
+     "role": "Chủ đề chính giữa tuần (Cách Short #4 đúng 8 tiếng)",
+     "goal": "Tập trung toàn bộ thông báo đẩy (Push Notification) cho video dài."
+    }
+   ]
+  },
+  {
+   "dow": 4,
+   "name": "Thứ 5",
+   "posts": [
+    {
+     "time": "12:00",
+     "format": "Short #5",
+     "cluster": "Cụm T4",
+     "role": "Mẹo nhanh / Chi tiết đắt giá nhất trong bài T4 (gắn link về bài T4)",
+     "goal": "Mở rộng độ phủ tới tệp khán giả mới trên nguồn cấp dữ liệu Shorts."
+    },
+    {
+     "time": "20:00",
+     "format": "Short #6",
+     "cluster": "Cụm T4",
+     "role": "Sai lầm thường gặp liên quan đến bài T4 (gắn link về bài T4)",
+     "goal": "Kéo lượt xem bổ sung sau 24 giờ đầu tiên của Video dài #2."
+    }
+   ]
+  },
+  {
+   "dow": 5,
+   "name": "Thứ 6",
+   "posts": [
+    {
+     "time": "12:00",
+     "format": "Short #7",
+     "cluster": "Cụm T6",
+     "role": "Teaser mở đường đặt câu hỏi kích thích tò mò cho Video dài tối nay",
+     "goal": "Thu thập tín hiệu nhân khẩu học người quan tâm trước khi lên bài chính."
+    },
+    {
+     "time": "20:00",
+     "format": "VIDEO DÀI #3",
+     "cluster": "",
+     "role": "Chủ đề chính cuối tuần làm việc",
+     "goal": "Tận dụng tâm lý thư giãn tối Thứ 6 của người xem để tăng thời gian xem."
+    }
+   ]
+  },
+  {
+   "dow": 6,
+   "name": "Thứ 7",
+   "posts": [
+    {
+     "time": "11:30",
+     "format": "Short #8",
+     "cluster": "Cụm T6",
+     "role": "Mẹo nhanh / Tóm tắt 1 ý độc lập của bài T6 (gắn link về bài T6)",
+     "goal": "Đón lượng truy cập cuối tuần tăng cao trên thiết bị di động."
+    },
+    {
+     "time": "20:00",
+     "format": "Short #9",
+     "cluster": "Cụm T6",
+     "role": "Phản biện / Tình huống thực tế từ bài T6 (gắn link về bài T6)",
+     "goal": "Duy trì điểm hoạt động của kênh trong ngày không có video dài."
+    }
+   ]
+  },
+  {
+   "dow": 0,
+   "name": "Chủ nhật",
+   "posts": [
+    {
+     "time": "11:30",
+     "format": "Short #10",
+     "cluster": "Cụm CN",
+     "role": "Teaser mở đường cho Video dài Chủ nhật (gắn link khi bài CN lên sóng)",
+     "goal": "Khởi động nhịp tương tác ngày Chủ nhật, cách bài chính 6,5 tiếng."
+    },
+    {
+     "time": "18:00",
+     "format": "VIDEO DÀI #4",
+     "cluster": "",
+     "role": "Chủ đề chính cuối tuần (Đăng sớm hơn các ngày thường 2 tiếng)",
+     "goal": "Đón khung giờ nghỉ ngơi tối CN và tạo khoảng cách 26,5h tới bài Thứ 2."
+    }
+   ]
+  }
+ ]
+}

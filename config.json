@@ -1,0 +1,134 @@
+{
+  "port": 4300,
+  "host": "0.0.0.0",
+  "projects": [
+    {
+      "id": "ea",
+      "name": "The Empirical Ascetic",
+      "root": "../empirical-ascetic",
+      "adapter": "ea", "skill": "dieu-phoi-ea",
+      "color": "#d9b26f",
+      "actions": [
+        {
+          "id": "shorts-dung",
+          "name": "Dựng Shorts",
+          "primary": true,
+          "when": "shorts",
+          "pick": "shorts",
+          "desc": "Dựng Shorts 9:16 (1080×1920, -14 LUFS) từ shorts.json → out/<playlist>/<video>/shorts/. Để trống ô chọn = dựng tất cả.",
+          "cmd": [
+            "/bin/bash",
+            "-c",
+            "export PATH=\"/opt/homebrew/bin:/usr/local/bin:$HOME/.nvm/versions/node/$(ls $HOME/.nvm/versions/node 2>/dev/null | tail -1)/bin:$PATH\"; python3 -c \"import jsonschema\" 2>/dev/null || { echo \"Cài thư viện Python jsonschema (cần cho scripts/pipe_check.py, chỉ làm một lần)…\"; python3 -m pip install --user --quiet jsonschema 2>/dev/null || python3 -m pip install --user --quiet --break-system-packages jsonschema; python3 -c \"import jsonschema\" || { echo \"❌ Không cài được jsonschema cho $(which python3). Chạy tay: python3 -m pip install --user jsonschema\"; exit 1; }; }; if [ ! -x node_modules/.bin/remotion ] || [ ! -s node_modules/.bin/remotion ]; then echo \"Sửa node_modules (lần đầu)…\"; npm install --no-audit --no-fund || true; fi; chmod +x node_modules/@remotion/compositor-*/remotion node_modules/@remotion/compositor-*/ffmpeg node_modules/@remotion/compositor-*/ffprobe node_modules/@esbuild/*/bin/esbuild 2>/dev/null; echo \"Python: $(which python3)\"; python3 scripts/shorts.py dung \"$@\"",
+            "shorts",
+            "{id}",
+            "{picks}"
+          ]
+        },
+        {
+          "id": "shorts-check",
+          "name": "Kiểm voice Shorts",
+          "when": "shorts",
+          "desc": "Voice của các short voice khác đã thu đủ chưa (data/shorts/S0N.wav|mp3|m4a).",
+          "cmd": [
+            "/bin/bash",
+            "-c",
+            "export PATH=\"/opt/homebrew/bin:/usr/local/bin:$HOME/.nvm/versions/node/$(ls $HOME/.nvm/versions/node 2>/dev/null | tail -1)/bin:$PATH\"; python3 -c \"import jsonschema\" 2>/dev/null || { echo \"Cài thư viện Python jsonschema (cần cho scripts/pipe_check.py, chỉ làm một lần)…\"; python3 -m pip install --user --quiet jsonschema 2>/dev/null || python3 -m pip install --user --quiet --break-system-packages jsonschema; python3 -c \"import jsonschema\" || { echo \"❌ Không cài được jsonschema cho $(which python3). Chạy tay: python3 -m pip install --user jsonschema\"; exit 1; }; }; echo \"Python: $(which python3)\"; python3 scripts/shorts.py check \"$@\"",
+            "shorts",
+            "{video}"
+          ]
+        },
+        {
+          "id": "shorts-kiem",
+          "name": "Kiểm Shorts với kịch bản",
+          "when": "shorts",
+          "desc": "Đối chiếu shorts.json với kich-ban.md: ý có trong video gốc, câu hỏi mở có chỗ trả lời, số từ, câu rao.",
+          "cmd": [
+            "/bin/bash",
+            "-c",
+            "export PATH=\"/opt/homebrew/bin:/usr/local/bin:$HOME/.nvm/versions/node/$(ls $HOME/.nvm/versions/node 2>/dev/null | tail -1)/bin:$PATH\"; python3 -c \"import jsonschema\" 2>/dev/null || { echo \"Cài thư viện Python jsonschema (cần cho scripts/pipe_check.py, chỉ làm một lần)…\"; python3 -m pip install --user --quiet jsonschema 2>/dev/null || python3 -m pip install --user --quiet --break-system-packages jsonschema; python3 -c \"import jsonschema\" || { echo \"❌ Không cài được jsonschema cho $(which python3). Chạy tay: python3 -m pip install --user jsonschema\"; exit 1; }; }; echo \"Python: $(which python3)\"; python3 scripts/shorts.py kiem \"$@\"",
+            "shorts",
+            "{video}"
+          ]
+        },
+        {
+          "id": "shorts-lich",
+          "name": "Lịch đăng Shorts",
+          "when": "shorts",
+          "desc": "Tạo khung lich-dang.json (thứ tự + ngày) từ shorts.json.",
+          "cmd": [
+            "/bin/bash",
+            "-c",
+            "export PATH=\"/opt/homebrew/bin:/usr/local/bin:$HOME/.nvm/versions/node/$(ls $HOME/.nvm/versions/node 2>/dev/null | tail -1)/bin:$PATH\"; python3 -c \"import jsonschema\" 2>/dev/null || { echo \"Cài thư viện Python jsonschema (cần cho scripts/pipe_check.py, chỉ làm một lần)…\"; python3 -m pip install --user --quiet jsonschema 2>/dev/null || python3 -m pip install --user --quiet --break-system-packages jsonschema; python3 -c \"import jsonschema\" || { echo \"❌ Không cài được jsonschema cho $(which python3). Chạy tay: python3 -m pip install --user jsonschema\"; exit 1; }; }; echo \"Python: $(which python3)\"; python3 scripts/shorts.py lich \"$@\"",
+            "shorts",
+            "{video}"
+          ]
+        },
+        {
+          "id": "anh-nhap",
+          "group": "images",
+          "primary": true,
+          "when": "images",
+          "name": "Nhập ảnh AI vào thư viện",
+          "desc": "anh_ai.py nhap: quét ảnh mới trong public/media/ai_generation/, chuẩn hoá 16:9, gắn nhãn vào index.json.",
+          "cmd": [
+            "python3",
+            "scripts/anh_ai.py",
+            "nhap",
+            "{id}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ccyt",
+      "name": "Cosmic Chortle",
+      "root": "../CosmicChortle",
+      "adapter": "ccyt", "skill": "dieu-phoi-ccyt",
+      "color": "#8fb8ff",
+      "extraCommandDirs": [
+        "mac"
+      ]
+    },
+    {
+      "id": "dsvc",
+      "name": "Đọc sách với con",
+      "root": "../doc-sach-voi-con-v2",
+      "adapter": "dsvc", "skill": "dieu-phoi",
+      "color": "#9fe0b0",
+      "extraCommandDirs": [
+        "youtube"
+      ],
+      "actions": [
+        {
+          "id": "hinh-check",
+          "group": "images",
+          "when": "images",
+          "name": "Kiểm đủ ảnh",
+          "desc": "pipeline.py hinh check: đủ ảnh theo hinh.json chưa.",
+          "cmd": [
+            "python3",
+            "scripts/pipeline.py",
+            "hinh",
+            "check",
+            "{name}"
+          ]
+        },
+        {
+          "id": "hinh-index",
+          "group": "images",
+          "primary": true,
+          "when": "images",
+          "name": "Cập nhật chỉ mục thư viện",
+          "desc": "pipeline.py hinh index: quét thu-vien-hinh/ → resources/hinh-index.json.",
+          "cmd": [
+            "python3",
+            "scripts/pipeline.py",
+            "hinh",
+            "index"
+          ]
+        }
+      ]
+    }
+  ]
+}

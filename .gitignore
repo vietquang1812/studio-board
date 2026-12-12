@@ -1,0 +1,22 @@
+# khoá API và file riêng của máy
+.env
+.DS_Store
+
+# bản sao lưu khi sửa tay, file chờ xoá, ảnh/tệp Claude xuất tạm
+*.bak
+*.bak-*
+*.bak[0-9]*
+_to_delete/
+Claude outputs/
+
+# nhật ký và trạng thái lúc chạy (tự sinh lại)
+control/runs/
+control/snap/
+control/claude-control.txt
+control/claude-log.txt
+control/claude-loi.jsonl
+*.tmp
+*.tmp-snap
+
+# mã truy cập của bảng (tự sinh trên từng máy)
+data/.token
